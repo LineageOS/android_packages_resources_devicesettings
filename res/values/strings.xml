@@ -124,6 +124,13 @@
     <string name="lift_to_silence_title">Pick up to stop ringing</string>
     <string name="lift_to_silence_summary">Lift the phone to silence incoming calls. It only works when your phone starts flat</string>
 
+    <!-- Flip open and close actions -->
+    <string name="open_to_answer_title">Flip open to answer</string>
+    <string name="open_to_answer_summary">Answer incoming calls on flip open</string>
+    <string name="flip_close_action_title">Flip close action</string>
+    <string name="flip_close_action_disconnect_summary">End calls unless you\'re using the speakerphone, a Bluetooth device, or a headset</string>
+    <string name="flip_close_action_continue_summary">Continue calls even after the flip is closed</string>
+
     <!-- Action toggles -->
     <string name="action_none">Disable</string>
     <string name="action_launch_camera">Launch camera</string>
