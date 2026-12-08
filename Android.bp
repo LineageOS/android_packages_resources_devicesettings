@@ -15,6 +15,6 @@ android_library {
         "androidx.core_core",
         "androidx.preference_preference",
     ],
-    sdk_version: "current",
+    platform_apis: true,
 
 }
