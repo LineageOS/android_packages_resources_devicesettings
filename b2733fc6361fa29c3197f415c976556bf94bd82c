@@ -16,6 +16,24 @@
       "message": "One thing to check here, not sure if we fully need to depend on SettingsLib, google added smaller libs for stuff like theme",
       "revId": "b2733fc6361fa29c3197f415c976556bf94bd82c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4b39d74_a412fa10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37678
+      },
+      "writtenOn": "2026-12-16T16:12:24Z",
+      "side": 1,
+      "message": "many device parts include this library without listing SettingsLib, we could drop the SettingsLib dependency in a follow-up if they all declare what they use",
+      "parentUuid": "9dd62d4b_7b64ae4f",
+      "revId": "b2733fc6361fa29c3197f415c976556bf94bd82c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
